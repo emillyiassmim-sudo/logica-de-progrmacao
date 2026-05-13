@@ -1,0 +1,14 @@
+C:\Users\14186316473\Códigos Aulas\AulaConsole\bin\Debug\net8.0\AulaConsole.exe
+C:\Users\14186316473\Códigos Aulas\AulaConsole\bin\Debug\net8.0\AulaConsole.deps.json
+C:\Users\14186316473\Códigos Aulas\AulaConsole\bin\Debug\net8.0\AulaConsole.runtimeconfig.json
+C:\Users\14186316473\Códigos Aulas\AulaConsole\bin\Debug\net8.0\AulaConsole.dll
+C:\Users\14186316473\Códigos Aulas\AulaConsole\bin\Debug\net8.0\AulaConsole.pdb
+C:\Users\14186316473\Códigos Aulas\AulaConsole\obj\Debug\net8.0\AulaConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\14186316473\Códigos Aulas\AulaConsole\obj\Debug\net8.0\AulaConsole.AssemblyInfoInputs.cache
+C:\Users\14186316473\Códigos Aulas\AulaConsole\obj\Debug\net8.0\AulaConsole.AssemblyInfo.cs
+C:\Users\14186316473\Códigos Aulas\AulaConsole\obj\Debug\net8.0\AulaConsole.csproj.CoreCompileInputs.cache
+C:\Users\14186316473\Códigos Aulas\AulaConsole\obj\Debug\net8.0\AulaConsole.dll
+C:\Users\14186316473\Códigos Aulas\AulaConsole\obj\Debug\net8.0\refint\AulaConsole.dll
+C:\Users\14186316473\Códigos Aulas\AulaConsole\obj\Debug\net8.0\AulaConsole.pdb
+C:\Users\14186316473\Códigos Aulas\AulaConsole\obj\Debug\net8.0\AulaConsole.genruntimeconfig.cache
+C:\Users\14186316473\Códigos Aulas\AulaConsole\obj\Debug\net8.0\ref\AulaConsole.dll
